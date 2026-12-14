@@ -1,0 +1,44 @@
+{
+  "app": "echo",
+  "version": "1.4.10",
+  "notes": "Echo now downloads its own updates from the internet, shows download progress on the Update button, and has Check for updates in the Echo menu.",
+  "date": "2026-12-14T11:02:45.672Z",
+  "exe": {
+    "name": "Echo-Setup-1.4.10.exe",
+    "size": 126054997,
+    "sha256": "85308e2ef14e94ca92eb27420c1d2edddd7be8fd2f951de2bca40c3dc6c1a00e"
+  },
+  "parts": [
+    {
+      "name": "Echo-Setup-1.4.10.part0",
+      "size": 22000000,
+      "sha256": "16e8e567db0dba21ccc11b5ffc42eaf9f7befc3571338682bd8a7b1da4cc3188"
+    },
+    {
+      "name": "Echo-Setup-1.4.10.part1",
+      "size": 22000000,
+      "sha256": "6ff7a04dd5c238d213c80cc9dd3c9fe05e7e6c01c3f6faeba8290e41bbb029e2"
+    },
+    {
+      "name": "Echo-Setup-1.4.10.part2",
+      "size": 22000000,
+      "sha256": "eb6b1a29941db65bc0e617d2f5caa3b2052a72ac6fbfefc7a6328cf70c99ec77"
+    },
+    {
+      "name": "Echo-Setup-1.4.10.part3",
+      "size": 22000000,
+      "sha256": "600d6a09d2c51a38da170582582d7b53979119a3d8c524cebe36fea2429e634a"
+    },
+    {
+      "name": "Echo-Setup-1.4.10.part4",
+      "size": 22000000,
+      "sha256": "5f8c66f75c1ed1474dd19b9207731a5f21833869aaad3596d84f04126322d04d"
+    },
+    {
+      "name": "Echo-Setup-1.4.10.part5",
+      "size": 16054997,
+      "sha256": "ceb9c619c290f2fb05dd38d072c3186d29010bd39fe37eab2acf416fc5504d88"
+    }
+  ],
+  "sig": "PtTHjET6ITxTtVONVuuDcgUSrDkgHL3RXwIIaCC2hbhF29UHGynkH+p8kW2RIfzLSK8EJkZ03+jtT2eDaA+6BQ=="
+}
