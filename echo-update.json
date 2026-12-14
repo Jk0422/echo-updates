@@ -1,44 +1,44 @@
 {
   "app": "echo",
-  "version": "1.4.10",
-  "notes": "Echo now downloads its own updates from the internet, shows download progress on the Update button, and has Check for updates in the Echo menu.",
-  "date": "2026-12-14T11:02:45.672Z",
+  "version": "1.4.11",
+  "notes": "The auto-type shortcut (Ctrl+Shift+V) now counts down before typing, like the button. Click into the box during the countdown; Esc cancels.",
+  "date": "2026-12-14T12:52:32.465Z",
   "exe": {
-    "name": "Echo-Setup-1.4.10.exe",
-    "size": 126054997,
-    "sha256": "85308e2ef14e94ca92eb27420c1d2edddd7be8fd2f951de2bca40c3dc6c1a00e"
+    "name": "Echo-Setup-1.4.11.exe",
+    "size": 126055276,
+    "sha256": "6a4056e0f033c2f188d6e74ee0788aa60344aeba81e9c7479983fa135dcbe9c9"
   },
   "parts": [
     {
-      "name": "Echo-Setup-1.4.10.part0",
+      "name": "Echo-Setup-1.4.11.part0",
       "size": 22000000,
-      "sha256": "16e8e567db0dba21ccc11b5ffc42eaf9f7befc3571338682bd8a7b1da4cc3188"
+      "sha256": "1ec2dc1b06b362f6611b54867ac8a582e85b14ccdd079be13ed60855f1819038"
     },
     {
-      "name": "Echo-Setup-1.4.10.part1",
+      "name": "Echo-Setup-1.4.11.part1",
       "size": 22000000,
-      "sha256": "6ff7a04dd5c238d213c80cc9dd3c9fe05e7e6c01c3f6faeba8290e41bbb029e2"
+      "sha256": "60e9f696980f74a3d4665d2fb4151640b31e48959d425a321cd023f714b4579e"
     },
     {
-      "name": "Echo-Setup-1.4.10.part2",
+      "name": "Echo-Setup-1.4.11.part2",
       "size": 22000000,
-      "sha256": "eb6b1a29941db65bc0e617d2f5caa3b2052a72ac6fbfefc7a6328cf70c99ec77"
+      "sha256": "2804b75d9ba749923b95f9db2a0d986e5522aa78aaf33ae1da6c1567f7e71a3d"
     },
     {
-      "name": "Echo-Setup-1.4.10.part3",
+      "name": "Echo-Setup-1.4.11.part3",
       "size": 22000000,
-      "sha256": "600d6a09d2c51a38da170582582d7b53979119a3d8c524cebe36fea2429e634a"
+      "sha256": "2b249898541efb56d3854f4e12602284cee0b42e7952ef578e1d6fb3e9e037fd"
     },
     {
-      "name": "Echo-Setup-1.4.10.part4",
+      "name": "Echo-Setup-1.4.11.part4",
       "size": 22000000,
-      "sha256": "5f8c66f75c1ed1474dd19b9207731a5f21833869aaad3596d84f04126322d04d"
+      "sha256": "951674bb46fcfc4179e8bc6dae1e5961face190c013eb4b1307059ec16f32f25"
     },
     {
-      "name": "Echo-Setup-1.4.10.part5",
-      "size": 16054997,
-      "sha256": "ceb9c619c290f2fb05dd38d072c3186d29010bd39fe37eab2acf416fc5504d88"
+      "name": "Echo-Setup-1.4.11.part5",
+      "size": 16055276,
+      "sha256": "7c130060617d00922a2cfe04d1e653c28b85373c61de4323afb263ac54cc28af"
     }
   ],
-  "sig": "PtTHjET6ITxTtVONVuuDcgUSrDkgHL3RXwIIaCC2hbhF29UHGynkH+p8kW2RIfzLSK8EJkZ03+jtT2eDaA+6BQ=="
+  "sig": "DTsyhjBmlTL9I2Uu/ZhswGWPFz49kSRWlBtd1zZsVbIj5cy2kNLqpRU63uProFzjXV+7xmLtHVh+gI+rLrTeDg=="
 }
